@@ -1,0 +1,6 @@
+{
+  "name": "SAOP Review & Execution Workbench",
+  "description": "Engineering code review tracker, stage-gated execution roadmap, and high-thinking architectural analyzer for the SA Opportunity Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
